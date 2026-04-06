@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hampton Marketing Collective — Organizational Structure</title>
+<meta name="description" content="Hampton Marketing Collective at Hampton University — organizational structure, 2026–2027 academic year.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy:#0C2340; --gold:#CFB53B; --teal:#0F6E56; --teal-l:#E1F5EE;
+    --blue:#185FA5; --blue-l:#E6F1FB; --amber:#854F0B; --amber-l:#FAEEDA;
+    --coral:#993C1D; --coral-l:#FAECE7; --purple:#534AB7; --purple-l:#EEEDFE;
+    --green:#3B6D11; --green-l:#EAF3DE; --white:#FFFFFF; --offwhite:#F8F6F0;
+    --border:#D3D1C7; --line:#C4BFAE; --muted:#5F5E5A;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Poppins', sans-serif; background: var(--navy); color: #1a1a1a; }
+
+  .banner { background: var(--navy); padding: 48px 64px 0; position: relative; overflow: hidden; }
+  .banner::before { content:''; position:absolute; inset:0; background-image:repeating-linear-gradient(45deg,transparent,transparent 60px,rgba(207,181,59,0.03) 60px,rgba(207,181,59,0.03) 61px); pointer-events:none; }
+  .wheel { position:absolute; right:52px; top:12px; opacity:0.06; width:220px; height:220px; pointer-events:none; }
+  .banner-inner { position:relative; z-index:1; max-width:1280px; margin:0 auto; padding-bottom:32px; border-bottom:2px solid var(--gold); display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap; gap:20px; }
+  .org-eyebrow { font-size:10px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .org-name { font-family:'Lora',serif; font-size:clamp(32px,4vw,52px); font-weight:700; color:var(--white); line-height:1.05; margin-bottom:8px; }
+  .org-sub { font-size:13px; font-weight:300; color:rgba(255,255,255,0.5); letter-spacing:0.04em; }
+  .banner-badge { display:inline-block; background:rgba(207,181,59,0.1); border:1.5px solid var(--gold); border-radius:4px; padding:7px 16px; margin-bottom:8px; }
+  .banner-badge-text { font-family:'Lora',serif; font-size:11px; color:var(--gold); letter-spacing:0.1em; }
+  .banner-meta { font-size:10px; color:rgba(255,255,255,0.3); text-align:right; }
+
+  .nav { background:rgba(0,0,0,0.2); border-bottom:1px solid rgba(207,181,59,0.15); padding:0 64px; }
+  .nav-inner { max-width:1280px; margin:0 auto; display:flex; overflow-x:auto; }
+  .nav a { font-size:10px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:rgba(255,255,255,0.45); text-decoration:none; padding:13px 18px; white-space:nowrap; border-bottom:2px solid transparent; transition:color .2s,border-color .2s; }
+  .nav a:hover { color:var(--gold); border-bottom-color:var(--gold); }
+
+  .main { background:var(--offwhite); padding:48px 64px 60px; }
+  .inner { max-width:1280px; margin:0 auto; }
+  .vline { width:2px; background:var(--line); margin:0 auto; }
+  .connector-center { display:flex; justify-content:center; }
+
+  .card { border-radius:10px; padding:18px 22px; }
+  .card-navy { background:var(--navy); border:2px solid rgba(207,181,59,0.35); }
+  .card-advisory { background:var(--navy); border:2px solid var(--coral); }
+  .card-exec { background:var(--navy); border:2px solid var(--teal); padding:20px 36px; text-align:center; }
+  .card-member { background:var(--navy); border:2px solid rgba(207,181,59,0.25); border-radius:10px; padding:18px 32px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+  .eyebrow { font-size:9px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; margin-bottom:5px; }
+  .card-title { font-size:15px; font-weight:600; color:var(--white); line-height:1.2; }
+  .card-sub { font-size:10.5px; font-weight:300; color:rgba(255,255,255,0.55); margin-top:4px; line-height:1.4; }
+  .card-note { font-size:10px; color:rgba(255,255,255,0.35); font-style:italic; margin-top:8px; }
+  .exec-roles { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin-top:12px; }
+  .exec-pill { font-size:10px; font-weight:500; padding:4px 12px; border-radius:20px; background:rgba(255,255,255,0.07); color:rgba(255,255,255,0.75); border:1px solid rgba(255,255,255,0.12); white-space:nowrap; }
+
+  .elig-box { background:var(--navy); border:1.5px solid rgba(207,181,59,0.4); border-left:4px solid var(--gold); border-radius:8px; padding:16px 20px; margin-bottom:32px; }
+  .elig-title { font-size:11px; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .elig-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:6px 24px; }
+  .elig-item { font-size:11px; color:rgba(255,255,255,0.7); font-weight:300; line-height:1.4; padding-left:14px; position:relative; }
+  .elig-item::before { content:'\2022'; position:absolute; left:0; color:var(--gold); font-weight:700; }
+
+  .gov-row { display:flex; justify-content:center; gap:24px; flex-wrap:wrap; }
+  .gov-card { flex:0 0 260px; max-width:280px; }
+
+  .branch { position:relative; height:48px; }
+  .branch-hline { position:absolute; top:0; left:17%; right:17%; height:2px; background:var(--line); }
+  .branch-drop { position:absolute; top:0; width:2px; height:100%; background:var(--line); }
+  .branch-drop-left { left:17%; }
+  .branch-drop-mid { left:calc(50% - 1px); }
+  .branch-drop-right { right:17%; }
+
+  .pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .pillar { border-radius:10px; overflow:hidden; }
+  .pillar-head { padding:16px 18px; }
+  .pillar-body { padding:12px 14px; display:flex; flex-direction:column; gap:7px; }
+
+  .p-liaison .pillar-head { background:var(--blue); }
+  .p-liaison .pillar-body { background:#EDF4FB; }
+  .p-helm .pillar-head { background:var(--amber); }
+  .p-helm .pillar-body { background:#FBF3E6; }
+  .p-dev .pillar-head { background:var(--coral); }
+  .p-dev .pillar-body { background:#FBF0EC; }
+
+  .sub { border-radius:7px; padding:9px 12px; transition:transform .15s,box-shadow .15s; }
+  .sub:hover { transform:translateY(-1px); box-shadow:0 3px 10px rgba(0,0,0,0.08); }
+  .p-liaison .sub { background:var(--blue-l); }
+  .p-helm .sub { background:var(--amber-l); }
+  .p-dev .sub { background:var(--coral-l); }
+  .sub-title { font-size:11.5px; font-weight:600; line-height:1.25; margin-bottom:2px; }
+  .sub-detail { font-size:10px; font-weight:400; line-height:1.35; opacity:0.75; }
+  .p-liaison .sub-title { color:var(--blue); } .p-liaison .sub-detail { color:var(--blue); }
+  .p-helm .sub-title { color:var(--amber); } .p-helm .sub-detail { color:var(--amber); }
+  .p-dev .sub-title { color:var(--coral); } .p-dev .sub-detail { color:var(--coral); }
+
+  .tags { display:flex; flex-wrap:wrap; gap:4px; margin-top:6px; }
+  .tag { font-size:8.5px; font-weight:600; letter-spacing:0.04em; padding:2px 7px; border-radius:3px; text-transform:uppercase; white-space:nowrap; }
+  .tag-amb  { background:var(--teal-l);   color:var(--teal); }
+  .tag-comp { background:var(--amber-l);  color:var(--amber); }
+  .tag-conf { background:var(--purple-l); color:var(--purple); }
+  .tag-asst { background:var(--green-l);  color:var(--green); }
+  .tag-adv  { background:#FFF8E1; color:#7A5900; border:1px solid var(--gold); }
+
+  .pillar-accent { padding:10px 12px; border-radius:6px; margin-top:4px; font-size:10px; font-weight:600; line-height:1.5; }
+  .p-helm .pillar-accent { background:rgba(133,79,11,0.08); border-left:3px solid var(--amber); color:var(--amber); }
+  .p-dev  .pillar-accent { background:rgba(153,60,29,0.08); border-left:3px solid var(--coral); color:var(--coral); }
+  .practice-tags { display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; }
+  .practice-tag { font-size:9px; font-weight:600; padding:3px 8px; border-radius:3px; background:var(--amber-l); color:var(--amber); }
+
+  .member-wrap { position:relative; margin-top:0; }
+  .member-wrap::before { content:''; display:block; width:2px; height:28px; background:var(--line); margin:0 auto; }
+  .member-title { font-size:15px; font-weight:600; color:var(--white); }
+  .member-sub { font-size:11px; font-weight:300; color:rgba(255,255,255,0.45); margin-top:3px; }
+  .member-right { font-size:11px; color:var(--gold); font-weight:500; text-align:right; line-height:1.8; }
+
+  .legend { display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:28px; padding-top:22px; border-top:1px solid var(--border); justify-content:center; }
+  .legend-item { display:flex; align-items:center; gap:7px; font-size:11px; color:var(--muted); }
+  .legend-dot { width:11px; height:11px; border-radius:3px; flex-shrink:0; }
+
+  .about { background:var(--navy); padding:48px 64px; }
+  .about-inner { max-width:1280px; margin:0 auto; }
+  .about-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:28px; }
+  .about-card { border-radius:10px; padding:20px; border:1px solid rgba(255,255,255,0.07); background:rgba(255,255,255,0.04); transition:background .2s; }
+  .about-card:hover { background:rgba(255,255,255,0.07); }
+  .about-icon { font-size:20px; margin-bottom:10px; display:block; }
+  .about-title { font-size:13px; font-weight:600; color:var(--white); margin-bottom:7px; }
+  .about-text { font-size:11.5px; font-weight:300; color:rgba(255,255,255,0.45); line-height:1.6; }
+  .section-eyebrow { font-size:10px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  .section-title { font-family:'Lora',serif; font-size:clamp(24px,3vw,34px); font-weight:700; color:var(--white); line-height:1.15; }
+
+  .footer { background:#060f1d; padding:20px 64px; border-top:1px solid rgba(207,181,59,0.2); display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  .footer-left { font-size:10px; color:rgba(255,255,255,0.28); font-weight:300; }
+  .footer-right { font-size:10px; color:var(--gold); font-weight:500; letter-spacing:0.06em; }
+
+  @media (max-width:900px) { .pillars { grid-template-columns:1fr; } .branch { display:none; } }
+  @media (max-width:760px) {
+    .about-grid { grid-template-columns:1fr; }
+    .banner,.nav,.main,.about,.footer { padding-left:24px; padding-right:24px; }
+    .gov-row { flex-direction:column; align-items:center; }
+    .gov-card { max-width:100%; flex:1 1 100%; }
+    .card-member { flex-direction:column; } .member-right { text-align:center; }
+    .banner-inner { justify-content:center; text-align:center; } .banner-meta { text-align:center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <svg class="wheel" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+    <circle cx="100" cy="100" r="90" stroke="white" stroke-width="6"/>
+    <circle cx="100" cy="100" r="20" stroke="white" stroke-width="6"/>
+    <circle cx="100" cy="100" r="6" fill="white"/>
+    <line x1="100" y1="80" x2="100" y2="10" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="100" y1="120" x2="100" y2="190" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="80" y1="100" x2="10" y2="100" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="120" y1="100" x2="190" y2="100" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="85.9" y1="85.9" x2="34.3" y2="34.3" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="114.1" y1="114.1" x2="165.7" y2="165.7" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="114.1" y1="85.9" x2="165.7" y2="34.3" stroke="white" stroke-width="5" stroke-linecap="round"/>
+    <line x1="85.9" y1="114.1" x2="34.3" y2="165.7" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+  <div class="banner-inner">
+    <div>
+      <div class="org-eyebrow">Hampton University · School of Business · Marketing Department</div>
+      <div class="org-name">Hampton Marketing<br>Collective</div>
+      <div class="org-sub">Organizational Structure &nbsp;·&nbsp; 2026–2027 Academic Year</div>
+    </div>
+    <div style="text-align:right;">
+      <div class="banner-badge"><div class="banner-badge-text">HOME BY THE SEA · EST. 2026</div></div>
+      <div class="banner-meta">Hampton University &nbsp;·&nbsp; Hampton, Virginia</div>
+    </div>
+  </div>
+</div>
+
+<div class="nav">
+  <div class="nav-inner">
+    <a href="#org-chart">Org chart</a>
+    <a href="#liaisons">National orgs</a>
+    <a href="#helm">The Helm Creative</a>
+    <a href="#eligibility">Eligibility</a>
+    <a href="#about">About HMC</a>
+  </div>
+</div>
+
+<div class="main" id="org-chart">
+<div class="inner">
+
+  <div class="elig-box" id="eligibility">
+    <div class="elig-title">Leadership Eligibility — Exec Board, Liaisons &amp; Assistants</div>
+    <div class="elig-grid">
+      <div class="elig-item">Marketing major preferred for all leadership positions</div>
+      <div class="elig-item">Cumulative GPA of 3.0 or higher · unofficial transcript required</div>
+      <div class="elig-item">Member of no more than 2 other student organizations</div>
+      <div class="elig-item">Good academic standing with the university</div>
+      <div class="elig-item">Able to fulfill the weekly time commitment of the role</div>
+      <div class="elig-item">Commit to attending all HMC events</div>
+      <div class="elig-item">Attend at least one national conference per year</div>
+      <div class="elig-item">Participate in at least one national case competition per year</div>
+      <div class="elig-item">Pay annual HMC dues of $35 by May 1, 2026 if elected</div>
+    </div>
+  </div>
+
+  <div class="gov-row">
+    <div class="gov-card card card-navy">
+      <div class="eyebrow" style="color:rgba(207,181,59,0.65);">Faculty</div>
+      <div class="card-title">Faculty Advisor</div>
+      <div class="card-sub">Strategy · external relations<br>CFDA oversight · FSF oversight · advisory board</div>
+    </div>
+    <div class="gov-card card card-advisory">
+      <div class="eyebrow" style="color:rgba(153,60,29,0.75);">External</div>
+      <div class="card-title">Advisory Board</div>
+      <div class="card-sub">Marketing executives<br>Hampton alumni · HBCUs</div>
+      <div class="card-note">Meets twice yearly · Fall &amp; Spring</div>
+    </div>
+  </div>
+
+  <div style="display:flex;justify-content:center;gap:24px;">
+    <div style="width:260px;display:flex;justify-content:center;"><div class="vline" style="height:24px;"></div></div>
+    <div style="width:260px;display:flex;justify-content:center;"><div class="vline" style="height:24px;"></div></div>
+  </div>
+  <div style="display:flex;justify-content:center;">
+    <div style="width:284px;height:2px;background:var(--line);"></div>
+  </div>
+  <div class="connector-center"><div class="vline" style="height:24px;"></div></div>
+
+  <div class="connector-center">
+    <div class="card card-exec" style="width:100%;max-width:620px;">
+      <div class="eyebrow" style="color:rgba(15,110,86,0.75);">Leadership</div>
+      <div class="card-title" style="font-size:17px;">Executive Board</div>
+      <div class="exec-roles">
+        <span class="exec-pill">President · 10–15 hrs/wk</span>
+        <span class="exec-pill">VP of National Orgs · 8–10 hrs/wk</span>
+        <span class="exec-pill">VP of The Helm Creative · 10–12 hrs/wk</span>
+        <span class="exec-pill">VP of Professional Dev · 8–10 hrs/wk</span>
+        <span class="exec-pill">VP of Communications · 6–8 hrs/wk</span>
+        <span class="exec-pill">Secretary · 4–6 hrs/wk</span>
+        <span class="exec-pill">Treasurer · 4–6 hrs/wk</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="branch">
+    <div class="branch-hline"></div>
+    <div class="branch-drop branch-drop-left"></div>
+    <div class="branch-drop branch-drop-mid"></div>
+    <div class="branch-drop branch-drop-right"></div>
+  </div>
+
+  <div class="pillars">
+
+    <div class="pillar p-liaison" id="liaisons">
+      <div class="pillar-head">
+        <div class="eyebrow" style="color:rgba(255,255,255,0.6);">Pillar One · 5–7 hrs/wk</div>
+        <div class="card-title" style="font-size:15px;">National Org Liaisons</div>
+        <div class="card-sub">Reports to VP of National Organizations</div>
+      </div>
+      <div class="pillar-body">
+        <div class="sub">
+          <div class="sub-title">American Marketing Association Liaison</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Assistant to National Sales Network's Student Ambassador</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Black Retail Action Group Liaison</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Council of Fashion Designers Liaison</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Assistant to National Retail Federation's Student Ambassador</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pillar p-helm" id="helm">
+      <div class="pillar-head">
+        <div class="eyebrow" style="color:rgba(255,255,255,0.6);">Pillar Two</div>
+        <div class="card-title" style="font-size:15px;">The Helm Creative</div>
+        <div class="card-sub">VP of The Helm Creative · 10–12 hrs/wk</div>
+      </div>
+      <div class="pillar-body">
+        <div style="background:rgba(133,79,11,0.12);border-radius:6px;padding:9px 12px;border-left:3px solid var(--amber);">
+          <div style="font-size:11px;font-weight:600;color:var(--amber);line-height:1.4;">HMC's creative marketing agency — built and run entirely by students, for real clients.</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Campus org projects</div>
+          <div class="sub-detail">Clubs, departments, HU units</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Local business projects</div>
+          <div class="sub-detail">Hampton Roads area clients</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Project team leads</div>
+          <div class="sub-detail">Student project managers</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Practice areas</div>
+          <div class="practice-tags">
+            <span class="practice-tag">Brand Management</span>
+            <span class="practice-tag">Digital Marketing</span>
+            <span class="practice-tag">Marketing/Consumer Research</span>
+            <span class="practice-tag">Social Media Marketing</span>
+            <span class="practice-tag">Marketing Strategy</span>
+          </div>
+        </div>
+        <div class="pillar-accent">Real clients. Real deliverables.<br>Real-world marketing experience.</div>
+      </div>
+    </div>
+
+    <div class="pillar p-dev">
+      <div class="pillar-head">
+        <div class="eyebrow" style="color:rgba(255,255,255,0.6);">Pillar Three</div>
+        <div class="card-title" style="font-size:15px;">Professional Development</div>
+        <div class="card-sub">VP of Professional Development · 8–10 hrs/wk</div>
+      </div>
+      <div class="pillar-body">
+        <div style="background:rgba(153,60,29,0.12);border-radius:6px;padding:9px 12px;border-left:3px solid var(--coral);">
+          <div style="font-size:11px;font-weight:600;color:var(--coral);line-height:1.4;">Programming that prepares members for careers — workshops, mentorship, conferences, and scholarship opportunities that build skills and open professional doors.</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Annual marketing summit</div>
+          <div class="sub-detail">Alumni + executive speakers · April</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Mentorship program</div>
+          <div class="sub-detail">Advisory board 1:1 matching</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Skills workshops</div>
+          <div class="sub-detail">Certifications · portfolio · LinkedIn</div>
+        </div>
+        <div class="sub">
+          <div class="sub-title">Scholarship pathways</div>
+          <div class="sub-detail">BRAG · NRF · CFDA · AMA pipelines</div>
+        </div>
+        <div class="pillar-accent">Career-ready from day one.<br>Conferences · networks · scholarships.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="member-wrap">
+    <div class="card-member">
+      <div>
+        <div class="member-title">General Membership — All Majors Welcome</div>
+        <div class="member-sub">Open enrollment each semester · All Hampton University students may join · Access to all programs, projects, and national org memberships</div>
+      </div>
+      <div class="member-right">
+        Annual dues: $35<br>
+        Exec board &amp; liaisons: Marketing majors preferred<br>
+        Leadership: GPA 3.0+ · max 2 other orgs<br>
+        Unofficial transcript required for leadership
+      </div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:var(--teal-l);border:1.5px solid var(--teal);"></div>Exec board</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--blue-l);border:1.5px solid var(--blue);"></div>National org liaisons &amp; assistants</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--amber-l);border:1.5px solid var(--amber);"></div>The Helm Creative</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--coral-l);border:1.5px solid var(--coral);"></div>Professional development</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--teal-l);border:1.5px solid var(--teal);"></div>Exec board / leadership</div>
+  </div>
+
+</div>
+</div>
+
+<div class="about" id="about">
+<div class="about-inner">
+  <div class="section-eyebrow">About HMC</div>
+  <div class="section-title">Built for marketing majors.<br>Designed to launch careers.</div>
+  <div class="about-grid">
+    <div class="about-card">
+      <span class="about-icon">&#9875;</span>
+      <div class="about-title">The Helm Creative</div>
+      <div class="about-text">HMC's creative marketing agency — built and run entirely by students. Practice areas include Brand Management, Digital Marketing, Marketing/Consumer Research, Social Media Marketing, and Marketing Strategy. Real deliverables for real clients before you graduate.</div>
+    </div>
+    <div class="about-card">
+      <span class="about-icon">&#127760;</span>
+      <div class="about-title">National Org Connections</div>
+      <div class="about-text">AMA, NSN, BRAG, CFDA, and NRF — competitions, conferences, scholarships, and career networks. NSN and NRF operate through a national student ambassador model with HMC providing dedicated on-campus coordination and support.</div>
+    </div>
+    <div class="about-card">
+      <span class="about-icon">&#127775;</span>
+      <div class="about-title">Leadership Eligibility</div>
+      <div class="about-text">HMC membership is open to all Hampton University students. Executive board positions and national org liaisons are preferably filled by Marketing majors. All leadership positions require a 3.0 GPA, max 2 other org memberships, an unofficial transcript, attendance at one national conference, and participation in one case competition per year.</div>
+    </div>
+    <div class="about-card">
+      <span class="about-icon">&#128197;</span>
+      <div class="about-title">Academic Year 2026–2027</div>
+      <div class="about-text">Elections April 2026 · Fall kickoff September 2026 · Annual Marketing Summit April 2027. Elected leader dues of $35 due May 1, 2026. General member dues collected at the September fall kickoff.</div>
+    </div>
+    <div class="about-card">
+      <span class="about-icon">&#128218;</span>
+      <div class="about-title">Advisory Board</div>
+      <div class="about-text">Marketing executives and Hampton alumni who mentor members, sponsor programs, and open career doors. The advisory board meets formally twice per year and supports individual mentorship year-round.</div>
+    </div>
+    <div class="about-card">
+      <span class="about-icon">&#9875;</span>
+      <div class="about-title">Home by the Sea</div>
+      <div class="about-text">Rooted in Hampton University's maritime identity and pirate spirit — HMC takes the helm for marketing students at one of America's great HBCUs, charting careers and steering brands forward across Hampton Roads and beyond.</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="footer">
+  <div class="footer-left">Hampton Marketing Collective · Hampton University · Hampton, Virginia · School of Business · Marketing Department · 2026–2027</div>
+  <div class="footer-right">THE HELM CREATIVE · Home by the Sea</div>
+</div>
+
+</body>
+</html>
